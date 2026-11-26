@@ -159,9 +159,10 @@ export default function Footer() {
               <FooterLabel className="ftRightLabel">Legal</FooterLabel>
 
               <div className="ftLegal">
-                <FooterPillLink to={ROUTES.PRIVACY_POLICY}>Privacy Policy</FooterPillLink>
-                <FooterPillLink to={ROUTES.TERMS}>Terms</FooterPillLink>
+                <FooterPillLink to={ROUTES.PRIVACY}>Privacy Policy</FooterPillLink>
+                <FooterPillLink to={ROUTES.TERMS_SHORT}>Terms</FooterPillLink>
                 <FooterPillLink to={ROUTES.DISCLAIMER}>Disclaimer</FooterPillLink>
+                <FooterPillLink to={ROUTES.DELETE_ACCOUNT}>Delete account</FooterPillLink>
               </div>
 
               <div className="ftLegalNote" style={{ color: "var(--muted2)", fontSize: 12, opacity: 0.75 }}>

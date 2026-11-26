@@ -364,8 +364,8 @@ export default function Career() {
               <div className="career-info-actions">
 
                 <a
-                  href="/files/Censorx Technologies.pdf"
-                  download="Censorx Technologies.pdf"
+                  href="/files/Internship Details - Censorx.ai.pdf"
+                  download="Internship Details - Censorx.ai.pdf"
                   className="career-details-btn"
                 >
                   Details

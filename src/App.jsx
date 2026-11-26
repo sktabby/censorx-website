@@ -23,6 +23,7 @@ import Contact from "./pages/Contact/Contact";
 import PrivacyPolicy from "./pages/Legal/PrivacyPolicy";
 import Terms from "./pages/Legal/Terms";
 import Disclaimer from "./pages/Legal/Disclaimer";
+import DeleteAccount from "./pages/Legal/DeleteAccount";
 import AboutUs from "./pages/AboutUs/AboutUs";
 import Team from "./pages/Team/Team";
 import Career from "./pages/Career/Career";
@@ -43,7 +44,8 @@ export default function App() {
           <Route path={ROUTES.HOME} element={<Home />} />
 
           <Route path={ROUTES.ROLES} element={<Roles />} />
-          <Route path={ROUTES.PRIVACY} element={<PrivacyEthics />} />
+          <Route path={ROUTES.PRIVACY} element={<PrivacyPolicy />} />
+          <Route path={ROUTES.PRIVACY_ETHICS} element={<PrivacyEthics />} />
           <Route path={ROUTES.FEATURES} element={<Features />} />
           <Route path={ROUTES.DOWNLOAD} element={<Download />} />
           <Route path={ROUTES.USER_GUIDE} element={<UserGuide />} />
@@ -56,9 +58,11 @@ export default function App() {
           <Route path={ROUTES.TEAM} element={<Team />} />
           <Route path={ROUTES.CAREER} element={<Career />} />
 
+          <Route path={ROUTES.TERMS_SHORT} element={<Terms />} />
           <Route path={ROUTES.PRIVACY_POLICY} element={<PrivacyPolicy />} />
           <Route path={ROUTES.TERMS} element={<Terms />} />
           <Route path={ROUTES.DISCLAIMER} element={<Disclaimer />} />
+          <Route path={ROUTES.DELETE_ACCOUNT} element={<DeleteAccount />} />
           <Route path={ROUTES.ABOUT} element={<AboutUs />} />
 
 

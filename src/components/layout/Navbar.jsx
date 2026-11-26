@@ -17,6 +17,7 @@ export default function Navbar() {
       { to: ROUTES.ABOUT, label: "About us" },
       { to: ROUTES.ROLES, label: "who can use censorX?" },
       { to: ROUTES.PRIVACY, label: "Privacy" },
+      { to: ROUTES.TERMS_SHORT, label: "Terms" },
       { to: ROUTES.TRL, label: "TRL" },
       { to: ROUTES.ROADMAP, label: "Roadmap" },
       { to: ROUTES.FAQ, label: "FAQ" },
